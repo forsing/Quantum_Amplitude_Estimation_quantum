@@ -65,9 +65,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -1671,17 +1671,17 @@ Cyclic Transfer Distribution | Exact Global MAP
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54515716
 TEST       | NLL 16.55014936
-NEXT       | 08 11 21 23 26 29 39
+NEXT       | 08 x 21 y 26 z 39
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.55143705
 TEST       | NLL 16.54677594
-NEXT       | 08 13 23 25 33 37 39
+NEXT       | 08 x 23 y 33 z 39
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54619192
 TEST       | NLL 16.56677225
-NEXT       | 11 23 26 29 32 34 37
+NEXT       | 11 x 26 y 32 z 37
 
 ==================================================================
 """
